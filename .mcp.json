@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sfgg-ecosystem": {
+      "command": "node",
+      "args": ["dist/index.js"]
+    }
+  }
+}
