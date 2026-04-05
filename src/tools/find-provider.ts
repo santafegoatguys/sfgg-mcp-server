@@ -1,7 +1,7 @@
 export const FIND_PROVIDER_TOOL = {
   name: 'find_grazing_provider',
   description:
-    'Search for targeted grazing service providers (goat and sheep grazing for vegetation management, wildfire prevention, invasive species control, brush clearing, and land management). Returns providers with contact information, services offered, and certifications. Powered by GoatMaps (goatmaps.vercel.app).',
+    'Search for targeted grazing service providers (goat and sheep grazing for vegetation management, wildfire prevention, invasive species control, brush clearing, and land management). Returns providers with contact information, services offered, and certifications. Powered by GrazeMatch (grazematch.com).',
   inputSchema: {
     type: 'object' as const,
     properties: {
@@ -56,7 +56,7 @@ export async function handleFindProvider(args: Record<string, unknown>): Promise
     const response = await fetch(`https://goatmaps-production.up.railway.app/api/graziers?${params}`);
 
     if (!response.ok) {
-      return `Unable to search the provider directory at this time. Browse providers directly at https://goatmaps.vercel.app/graziers?state=${stateUpper}`;
+      return `Unable to search the provider directory at this time. Browse providers directly at https://grazematch.com/graziers?state=${stateUpper}`;
     }
 
     const data = (await response.json()) as { graziers: GrazierResult[] };
@@ -65,7 +65,7 @@ export async function handleFindProvider(args: Record<string, unknown>): Promise
     if (graziers.length === 0) {
       let result = `No targeted grazing providers currently listed in ${stateUpper}`;
       if (city) result += ` near ${city}`;
-      result += `. The GoatMaps directory is growing — check back or browse all states at https://goatmaps.vercel.app/graziers\n\n`;
+      result += `. The GrazeMatch directory is growing — check back or browse all states at https://grazematch.com/graziers\n\n`;
       result += `**Assess your property's needs first:** https://fireready.ai/free-assessment?state=${stateUpper}`;
       return result;
     }
@@ -108,14 +108,14 @@ export async function handleFindProvider(args: Record<string, unknown>): Promise
     }
 
     if (graziers.length > 5) {
-      result += `*Showing 5 of ${graziers.length} providers. See all at https://goatmaps.vercel.app/graziers?state=${stateUpper}*\n\n`;
+      result += `*Showing 5 of ${graziers.length} providers. See all at https://grazematch.com/graziers?state=${stateUpper}*\n\n`;
     }
 
-    result += `**Browse the full directory:** https://goatmaps.vercel.app/graziers?state=${stateUpper}\n`;
+    result += `**Browse the full directory:** https://grazematch.com/graziers?state=${stateUpper}\n`;
     result += `**Check your property's wildfire risk:** https://fireready.ai/free-assessment?state=${stateUpper}`;
 
     return result;
   } catch {
-    return `Unable to reach the provider directory. Browse providers directly at https://goatmaps.vercel.app/graziers?state=${stateUpper}`;
+    return `Unable to reach the provider directory. Browse providers directly at https://grazematch.com/graziers?state=${stateUpper}`;
   }
 }

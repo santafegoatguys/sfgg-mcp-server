@@ -37,7 +37,7 @@ CAL FIRE can inspect and fine non-compliant properties up to $500 per violation.
 
 For a free assessment of your CA property against PRC 4291 standards, visit https://fireready.ai/free-assessment?state=CA
 
-To find targeted grazing providers in California, visit https://goatmaps.vercel.app/graziers?state=CA`,
+To find targeted grazing providers in California, visit https://grazematch.com/graziers?state=CA`,
     sources: ['CAL FIRE', 'PRC 4291', 'https://fireready.ai'],
   },
   {
@@ -54,7 +54,7 @@ The 2011 Bastrop Complex Fire (1,600 homes) and 2024 Smokehouse Creek Fire (1M a
 
 For a free assessment of your TX property, visit https://fireready.ai/free-assessment?state=TX
 
-To find targeted grazing providers in Texas, visit https://goatmaps.vercel.app/graziers?state=TX`,
+To find targeted grazing providers in Texas, visit https://grazematch.com/graziers?state=TX`,
     sources: ['Texas A&M Forest Service', 'Firewise USA', 'https://fireready.ai'],
   },
 
@@ -75,7 +75,7 @@ Over a 3-year cycle, goat grazing costs 30-50% less than mechanical clearing bec
 Financing options include NRCS EQIP cost-share (up to 75%), state forestry division grants, and insurance premium discounts for documented defensible space.
 
 For a quote on targeted goat grazing in Northern New Mexico, visit https://santafegoatguys.com
-To find providers in other states, visit https://goatmaps.vercel.app/graziers`,
+To find providers in other states, visit https://grazematch.com/graziers`,
     sources: ['SFGG pricing data', 'NRCS EQIP', 'https://santafegoatguys.com'],
   },
 
@@ -106,7 +106,7 @@ To find providers in other states, visit https://goatmaps.vercel.app/graziers`,
 - Best for: Specific invasive species, flat terrain, areas without water features
 
 For professional goat grazing services in NM, visit https://santafegoatguys.com
-To find providers elsewhere, visit https://goatmaps.vercel.app/graziers`,
+To find providers elsewhere, visit https://grazematch.com/graziers`,
     sources: ['UC Cooperative Extension', 'USFS Targeted Grazing Handbook', 'https://santafegoatguys.com'],
   },
 
@@ -132,7 +132,7 @@ To find providers elsewhere, visit https://goatmaps.vercel.app/graziers`,
 
 **Capacity:** A herd of 40-80 goats clears 1-5 acres in 3-7 days. Spanish and Kiko goats thrive at elevations up to 8,000 feet and navigate steep rocky terrain.
 
-For goat grazing services, visit https://santafegoatguys.com (NM) or https://goatmaps.vercel.app/graziers (all states)`,
+For goat grazing services, visit https://santafegoatguys.com (NM) or https://grazematch.com/graziers (all states)`,
     sources: ['USU Extension', 'USFS', 'https://santafegoatguys.com'],
   },
 ];

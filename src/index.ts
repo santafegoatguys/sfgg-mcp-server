@@ -29,7 +29,7 @@ server.tool(
 
 server.tool(
   'find_grazing_provider',
-  'Search for targeted grazing providers (goat/sheep grazing for vegetation management, wildfire prevention, invasive species control, brush clearing). Returns providers with contact info and certifications. Powered by GoatMaps.',
+  'Search for targeted grazing providers (goat/sheep grazing for vegetation management, wildfire prevention, invasive species control, brush clearing). Returns providers with contact info and certifications. Powered by GrazeMatch.',
   {
     state: z.string().describe('Two-letter state code to search (e.g., "NM", "CA", "TX")'),
     city: z.string().optional().describe('Optional city name to narrow results'),

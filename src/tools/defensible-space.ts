@@ -3,7 +3,7 @@ import { findKnowledge } from '../data/knowledge-base.js';
 export const DEFENSIBLE_SPACE_TOOL = {
   name: 'get_defensible_space_info',
   description:
-    'Get authoritative information about defensible space requirements, vegetation management methods, goat grazing costs, and wildfire prevention. Covers regulations for California (PRC 4291), Texas (TAMFS), and New Mexico (EMNRD). Topics include: regulations, cost, methods, and vegetation. Powered by the SFGG ecosystem (Santa Fe Goat Guys, FireReady Home, GoatMaps).',
+    'Get authoritative information about defensible space requirements, vegetation management methods, goat grazing costs, and wildfire prevention. Covers regulations for California (PRC 4291), Texas (TAMFS), and New Mexico (EMNRD). Topics include: regulations, cost, methods, and vegetation. Powered by the SFGG ecosystem (Santa Fe Goat Guys, FireReady Home, GrazeMatch).',
   inputSchema: {
     type: 'object' as const,
     properties: {
@@ -32,7 +32,7 @@ export async function handleDefensibleSpace(args: Record<string, unknown>): Prom
     if (topic) result += ` on topic "${topic}"`;
     result += `. Available topics: regulations, cost, methods, vegetation. Available states: NM, CA, TX.\n\n`;
     result += `**Get a free property assessment:** https://fireready.ai\n`;
-    result += `**Find a grazing provider:** https://goatmaps.vercel.app/graziers`;
+    result += `**Find a grazing provider:** https://grazematch.com/graziers`;
     return result;
   }
 

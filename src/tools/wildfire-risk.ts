@@ -98,7 +98,7 @@ export async function handleWildfireRisk(args: Record<string, unknown>): Promise
       result += `\n**Need professional help?** Santa Fe Goat Guys provides targeted goat grazing for defensible space in Northern NM: https://santafegoatguys.com`;
     }
 
-    result += `\n**Find a provider near you:** https://goatmaps.vercel.app/graziers?state=${stateUpper}`;
+    result += `\n**Find a provider near you:** https://grazematch.com/graziers?state=${stateUpper}`;
 
     return result;
   } catch {
